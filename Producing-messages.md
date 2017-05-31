@@ -4,13 +4,13 @@ You will then get a delivery report in form of a Message.
 
 There are two way to send data:
 
-- void ProduceAsync(..., IDeliveryHandler handler)
+- `void ProduceAsync(..., IDeliveryHandler handler)`
 Your data is send to librdkafka, and the delivery report will be feed via handler.HandleDeliveryReport
 You can reuse the same delivery handler for multiple message. You are ensured that HandleDeliveryReport are called in order received by the broker - if order is important for you, this is the method to use
 
-- Task<Message> ProduceAsync(...)
+- `Task<Message> ProduceAsync(...)`
 This will create a TaskCompletionSource linked to the message sent. The task will be completed when librdkafka return the callbacks
 
-Important notes
+### Important notes
 - If librdkafka can't send the message or there was an error, ProduceAsync still work, but the Message received will have a non-null Error
 - If you active set delivery.report.only.error or call ProduceAsync with disableDeliveryCallback, librdkafka will not call callbacks on successfull produced messages. You must not use the Task ProduceAsync in this case, as the task will never complete. You should not use a deliveryhandler which await a callback for every message sent.
