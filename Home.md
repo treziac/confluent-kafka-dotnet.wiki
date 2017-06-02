@@ -1,8 +1,7 @@
 Welcome to the confluent-kafka-dotnet wiki!
 
-Creating client
+[Create client](https://github.com/treziac/confluent-kafka-dotnet/wiki/Client-Creation)
 
-Producing message
+[Producing message](https://github.com/treziac/confluent-kafka-dotnet/wiki/Producing-messages)
 
-Consuming message
-
+[Consuming message](https://github.com/treziac/confluent-kafka-dotnet/wiki/Consuming-messages)
