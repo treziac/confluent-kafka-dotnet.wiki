@@ -1,6 +1,6 @@
 See also https://github.com/edenhill/librdkafka/blob/master/INTRODUCTION.md and https://github.com/edenhill/librdkafka/wiki.
 
-### Something strange is going on, how do I find out what RdKafka is doing?
+### Something strange is going on, how do I find out what Confluent.Kafka is doing?
 
 Set the `debug` config option to get detailed log information about internals.
 See https://github.com/edenhill/librdkafka/blob/master/CONFIGURATION.md for all supported values.
