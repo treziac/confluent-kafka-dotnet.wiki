@@ -11,7 +11,8 @@ var config = new Dictionary<string,object>(
     ["debug"] = "all",
     ["bootstrap.servers"] = brokerList,
 }
-using (Producer producer = new Producer(config)
+using (Producer producer = new Producer(config))
+{...
 ```
 
 ### Why am I getting low throughput when awaiting Produce()?
